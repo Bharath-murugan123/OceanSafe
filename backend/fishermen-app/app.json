@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "OceanSafe",
+    "slug": "oceansafe-fishermen",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0a3d6b"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a3d6b"
+      },
+      "package": "com.oceansafe.fishermen"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
